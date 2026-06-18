@@ -1,0 +1,263 @@
+
+/*____________________________________Header_________________________________________*/
+
+.headers{
+	
+	background: linear-gradient(#edbed9,#c5dfeb);
+	width:100%;
+	position:sticky;
+	top:0px;
+	z-index:2;
+	
+}
+
+/*--------------------------------logo--------------------------------------------*/
+.logo{
+	font-size:25px;
+	color:#a663a3;
+	font-family:comic sans ms;
+}
+/*--------------------------------home age character etc---------------------------*/
+.block a{
+	text-decoration:none;
+	font-size:18px;
+	margin:10px 0px 20px 0px;
+	max-width:100%;
+	color:#6d566d;
+	font-family:comic sans ms;
+}
+
+.block a:hover{
+	text-decoration:underline;
+	color:#ca8ca2;
+	
+}
+
+.block a:active{
+	color:#887087;
+}
+
+/*-------------------subcategories in home-------------------------------------*/
+.sub{
+	display:none;
+	color:#6d566d;
+	background-color:white;
+	font-size:20px;
+	position:absolute;
+	background-color:#fcf3ec;
+	border-radius:10px;
+}
+.sub li{
+	list-style:circle;
+}
+.sub li a{
+	color:black;
+	display:block;
+}
+
+.sub li a:hover{
+	background-color:red;
+}
+
+th:hover .sub,
+.sub:hover{
+	display:block;
+}
+
+/*____________________shop_________________________________________*/
+
+
+.shop{
+	font-size:25px;
+	color:#406270;
+	font-family:comic sans ms;
+	text-align:center;
+}
+
+
+/*___________________________barbie_________________________________________*/
+
+.buy{
+	text-decoration:none;
+	font-size:20px; 
+	border:1px solid #df5091;
+	margin:0px 30px 0px 30px;
+	padding:10px;
+	font-family:comic sans ms;
+	border-radius:20px;
+	background-color:white;
+	color:#df5091;
+	box-shadow:3px 3px 3px #df5091;
+}
+
+.buy:hover{
+	background-color:#df5091;
+	color:white;
+	box-shadow:3px 3px 3px white;
+}
+
+/*___________________________art and craft_______________________________________*/
+
+.ac{
+	font-size:25px;
+	color:gray;
+	font-family:calibri;
+}
+
+/*__________________________footer_____________________________________________*/
+
+.footer{
+	background:url(img/footer1.png);
+}
+ul li{
+	
+	list-style-type:none;
+	padding-bottom:10px;
+}
+
+ul li a{
+	color:#6d566d;
+	font-size:20px;
+	font-family:comic sans ms;
+	text-decoration:none;
+}
+.fblock{
+	font-size:30px;
+	font-family:comic sans ms;
+	color:#6d566d;
+	max-width:100%;
+	padding-top:150px;
+}
+
+/*____________________________login______________________________________________*/
+
+.login{
+	color:#585656; 
+	text-decoration:none;
+}
+
+.login:hover{
+	text-decoration:underline;
+}
+
+/*______________________________contact us________________________________________*/
+
+.contact{
+	border-radius:5px;
+	font-size:20px;
+	border:1px solid #406270;
+	padding:15px 30px;
+	background:linear-gradient(#edbed9,#c5dfeb);
+	box-shadow:3px 3px 3px #406270;
+	color:#406270;
+	text-decoration:none;
+}
+
+.contact:hover{
+		background:linear-gradient(#c5dfeb,#edbed9);
+		color:#6d566d;
+}
+
+
+/*__________________________________faq__________________________________________*/
+
+.que{
+	cursor:pointer;
+	color:#406270;
+	font-size:25px;
+	border-radius:10px;
+	padding:20px 20px 20px 20px;
+	background:#c5dfeb;
+	box-shadow:3px 3px 3px #406270;
+}
+
+.sum{
+	list-style-type:none;
+}
+
+.ans{
+	background:white;
+	font-size:20px; 
+	padding:20px; 
+	border-radius:10px;
+	box-shadow:3px 3px 3px #ffe6e6;
+	color:#fa7992;
+}
+
+.que1{
+	cursor:pointer;
+	color:#fa7992;
+	font-size:25px;
+	border-radius:10px;
+	padding:20px 20px 20px 20px;
+	background:#ffe6e6;
+	box-shadow:3px 3px 3px #fa7992;
+}
+.ans1{
+	background:white;
+	font-size:20px; 
+	padding:20px; 
+	border-radius:10px;
+	box-shadow:3px 3px 3px #c5dfeb;
+	color:#406270;
+}
+
+/*___________________________________category_____________________________________*/
+
+.cat{
+	font-size:16px;
+	font-family:comic sans ms;
+	color:#6d566d;
+	cursor:pointer;
+}
+
+.subcat{
+	max-height:80px;	
+	overflow-y:auto;
+	Scrollbar-width:thin;
+}
+
+.subcat li a{
+	font-size:18px;
+	font-family:calibri;
+	color:#406270;
+}
+
+.subcat -webkit-track{
+	color:#6d566d;
+	
+}
+/*__________________________shoping___________________________________________*/
+
+.category{
+	box-shadow:5px 5px 5px #f1c49f;
+	background-color:white;
+}
+
+.add a{
+	padding:7px 10px 7px 10px; 
+	background:linear-gradient(#edbed9,#c5dfeb); 
+	font-size:15px;
+	text-decoration:none;
+	color:#406270;
+}
+
+.add a:hover{
+	background:linear-gradient(#c5dfeb,#edbed9); 
+	box-shadow:2px 2px 2px lightgray;
+}
+
+.quick a{
+	padding:7px 10px 7px 10px; 
+	border:2px solid #f1c49f; 
+	font-size:15px;
+	color:#406270;
+	text-decoration:none;
+}
+
+.quick a:hover{
+	box-shadow:2px 2px 2px lightgray;
+}
+
+
+
